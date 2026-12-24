@@ -1,0 +1,9 @@
+*.pcap
+*.pcapng
+*.tar.gz
+*.zip
+__pycache__/
+.env
+audit/
+plan/
+tables/
