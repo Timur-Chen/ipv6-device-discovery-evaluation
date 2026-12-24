@@ -1,0 +1,1 @@
+de052697f329af4a71fc4acb14abddc44feaa133ac5d0feff6e852068fd5ca98  /var/lib/suricata/rules/suricata.rules

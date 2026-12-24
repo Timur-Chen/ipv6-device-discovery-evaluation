@@ -1,0 +1,11 @@
+run,rep,profile,cache_condition,passive_recall_pct,active_recall_pct,current_hybrid_recall_pct,history_hybrid_recall_pct,active_probes,current_hybrid_probes,history_hybrid_probes,history_candidate_validation_attempts,current_candidate_validation_attempts,history_nd_only_attempts,current_nd_only_attempts,active_span_probe_count,current_span_probe_count,history_span_probe_count,history_validation_candidates_skipped,current_validation_candidates_skipped,history_minus_current_recall_pp,h1_probe_reduction_pct,historical_candidate_count,current_candidate_count,historical_snapshot_count,current_snapshot_count,observed_workload_events,planned_workload_events
+01_low,1,low,controlled_eviction,0,100,0,100,2,0,2,2,0,0,0,2,0,2,0,0,100,0.0,2,0,3,6,0,0
+01_unsw_periodic,1,unsw_periodic,controlled_eviction,100,100,100,100,2,0,0,0,0,0,0,2,0,0,3,2,0,100.0,3,2,3,6,5,5
+02_unsw_periodic,2,unsw_periodic,controlled_eviction,100,100,100,100,2,0,0,0,0,0,0,2,0,0,3,2,0,100.0,3,2,12,6,5,5
+02_low,2,low,controlled_eviction,0,100,0,100,2,0,3,3,0,0,0,2,0,3,0,0,100,-50.0,3,0,21,6,0,0
+03_low,3,low,controlled_eviction,0,100,0,100,2,0,3,3,0,0,0,2,0,3,0,0,100,-50.0,3,0,30,6,0,0
+03_unsw_periodic,3,unsw_periodic,controlled_eviction,100,100,100,100,2,0,0,0,0,0,0,2,0,0,3,2,0,100.0,3,2,39,6,5,5
+04_unsw_periodic,4,unsw_periodic,controlled_eviction,100,100,100,100,2,0,0,0,0,0,0,2,0,0,3,2,0,100.0,3,2,48,6,5,5
+04_low,4,low,controlled_eviction,0,100,0,100,2,0,3,3,0,0,0,2,0,3,0,0,100,-50.0,3,0,57,6,0,0
+05_low,5,low,controlled_eviction,0,100,0,100,2,0,3,3,0,0,0,2,0,3,0,0,100,-50.0,3,0,66,6,0,0
+05_unsw_periodic,5,unsw_periodic,controlled_eviction,100,100,100,100,2,0,0,0,0,0,0,2,0,0,3,2,0,100.0,3,2,75,6,5,5

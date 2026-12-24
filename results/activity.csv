@@ -1,0 +1,5 @@
+profile,mean_recall_pct,workload_requests,observed_A,mean_A_s,observed_B,mean_B_s
+low,20.0,0,0,,2,3.627
+unsw_periodic,100.0,25,5,0.023,5,0.035
+mirage_bursty,100.0,45,5,2.825,5,2.656
+always_active,100.0,50,5,1.793,5,2.029

@@ -1,0 +1,16 @@
+{
+  "analysis_started_utc": "2026-12-23T04:34:40.157865+00:00",
+  "archive_sha256": "95c202ce26400c943643bf0295ed1414ba68a96b8bfb32663d3ea4c809a9b7e8",
+  "suricata_version": "This is Suricata version 8.0.7 RELEASE",
+  "config_sha256": "82fcfb0bfdb0e3b00bd1b9c9d0a47c7c854e5a48323d40b222841e430c0da8e6",
+  "rules_sha256": "de052697f329af4a71fc4acb14abddc44feaa133ac5d0feff6e852068fd5ca98",
+  "config_source": "/etc/suricata/suricata.yaml",
+  "rules_source": "/var/lib/suricata/rules/suricata.rules",
+  "rule_scope": "Only supplied -S ruleset; separate control not included.",
+  "capture_scope": "80 original SPAN files from 10 completed blocks; failed attempt and preflight excluded.",
+  "positive_control_sid": 9900002,
+  "positive_control_alerts": 1,
+  "note": "New offline analysis. Not historical SID 9900001 output. Alerts from duplicate viewpoints are not unique incidents.",
+  "analysis_ended_utc": "2026-12-23T05:06:04.110837+00:00",
+  "completed_without_processing_errors": true
+}

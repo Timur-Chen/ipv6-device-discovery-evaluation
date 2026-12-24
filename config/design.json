@@ -1,0 +1,16 @@
+{
+  "endpoints": ["HostA1", "HostB1"],
+  "segments": ["2001:db8:1::/64", "2001:db8:2::/64"],
+  "window_seconds": 60,
+  "max_history_seconds": 900,
+  "blocks_per_profile": 5,
+  "H2_offsets_s": {
+    "low": [],
+    "unsw_periodic": [0,10.625,22.939,36.324,59.373],
+    "mirage_bursty": [3,3.008,39.573,39.817,40.307,41.290,43.250,47.166,55],
+    "always_active": [2,8,14,20,26,32,38,44,50,56]
+  },
+  "integrated_periodic_offsets_s": [2,11.350,22.186,33.965,54.248],
+  "ids": "Suricata 8.0.7, Emerging Threats Open, offline",
+  "control_sids": [9900001,9900002]
+}

@@ -1,0 +1,11 @@
+batch,profile,phase,selected,processed,empty,failures,et_open_alerts
+initial,paired,active_only,10,10,0,0,0
+initial,paired,history_guided,10,10,0,0,0
+integrated,low,active_only,10,10,0,0,0
+integrated,low,passive_only,10,0,10,0,
+integrated,low,current_data_hybrid,10,3,7,0,0
+integrated,low,history_enabled_hybrid,10,10,0,0,0
+integrated,unsw_periodic,active_only,10,10,0,0,0
+integrated,unsw_periodic,passive_only,10,10,0,0,0
+integrated,unsw_periodic,current_data_hybrid,10,4,6,0,0
+integrated,unsw_periodic,history_enabled_hybrid,10,0,10,0,

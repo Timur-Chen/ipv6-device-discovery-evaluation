@@ -1,0 +1,9 @@
+profile,method,mean_recall_pct,mean_probes,probes_per_detection,full_coverage_all_blocks
+low,active_only,100.0,2,1.0,True
+low,passive_only,0.0,0,,False
+low,current_data_hybrid,0.0,0,,False
+low,history_enabled_hybrid,100.0,2.8,1.4,True
+unsw_periodic,active_only,100.0,2,1.0,True
+unsw_periodic,passive_only,100.0,0,0.0,True
+unsw_periodic,current_data_hybrid,100.0,0,0.0,True
+unsw_periodic,history_enabled_hybrid,100.0,0,0.0,True

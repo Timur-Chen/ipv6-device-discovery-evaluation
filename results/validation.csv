@@ -1,0 +1,7 @@
+profile,method,phases,mean_seconds,sample_sd_seconds,mean_request_frame_bytes
+low,active_only,5,4.50022,0.031533,164
+low,current_data_hybrid,0,,,0
+low,history_enabled_hybrid,5,0.520684,0.082457,330.4
+unsw_periodic,active_only,5,4.486701,0.020285,164
+unsw_periodic,current_data_hybrid,0,,,0
+unsw_periodic,history_enabled_hybrid,0,,,0
