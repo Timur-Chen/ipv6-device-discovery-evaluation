@@ -50,4 +50,4 @@ The archive audit performed 912 checks with zero flagged issues and 34 matched d
 
 The nine files under data/initial and data/integrated are byte-for-byte copies from Thesis_IDS_Evidence.zip. The source directories were ids_etopen_20261023_064454 and ids_integrated_20261222_233401. All 80 capture hashes were checked against the private H1/H3 archive during preparation. The initial summary has no per-file status column. Its 20 reported rows are counted as processed. The failures column covers listed inputs only. The offline tools are separate from laboratory acquisition scripts.
 
-This repository supports offline verification of recorded measurements. It omits raw captures, live acquisition scripts, credentials and full VM configurations. AI assistance was used in script preparation, analysis checks and documentation.
+This repository supports offline verification of recorded measurements. It omits raw captures, live acquisition scripts, credentials and full VM configurations. 
